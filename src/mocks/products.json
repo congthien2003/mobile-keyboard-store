@@ -1,0 +1,316 @@
+[
+  {
+    "id": "1",
+    "name": "Ducky One 3 RGB TKL",
+    "slug": "ducky-one-3-rgb-tkl",
+    "categoryId": "1",
+    "categoryName": "Mechanical Keyboards",
+    "description": "Bàn phím cơ học TKL với RGB đẹp mắt, switch Cherry MX chất lượng cao",
+    "shortDescription": "Bàn phím cơ TKL RGB cao cấp",
+    "price": 2500000,
+    "originalPrice": 3000000,
+    "discountPercentage": 17,
+    "rating": 4.8,
+    "reviewCount": 156,
+    "stock": 25,
+    "isActive": true,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&h=400&fit=crop"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=300&h=200&fit=crop",
+    "variants": [
+      {
+        "id": "1-1",
+        "name": "Cherry MX Red",
+        "price": 2500000,
+        "stock": 10,
+        "isActive": true
+      },
+      {
+        "id": "1-2",
+        "name": "Cherry MX Blue",
+        "price": 2500000,
+        "stock": 8,
+        "isActive": true
+      },
+      {
+        "id": "1-3",
+        "name": "Cherry MX Brown",
+        "price": 2500000,
+        "stock": 7,
+        "isActive": true
+      }
+    ],
+    "specifications": {
+      "layout": "TKL (87 keys)",
+      "switch": "Cherry MX",
+      "connection": "USB-C",
+      "backlight": "RGB",
+      "material": "ABS Plastic",
+      "weight": "850g"
+    },
+    "tags": ["rgb", "tkl", "cherry-mx", "gaming"],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "GMMK Pro 75%",
+    "slug": "gmmk-pro-75",
+    "categoryId": "2",
+    "categoryName": "Keyboard Kits",
+    "description": "Bộ kit bàn phím cơ 75% cao cấp với case nhôm CNC, PCB hotswap",
+    "shortDescription": "Kit bàn phím 75% cao cấp",
+    "price": 4500000,
+    "originalPrice": 5000000,
+    "discountPercentage": 10,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "stock": 12,
+    "isActive": true,
+    "isFeatured": true,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&h=400&fit=crop"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300&h=200&fit=crop",
+    "variants": [
+      {
+        "id": "2-1",
+        "name": "Black Case",
+        "price": 4500000,
+        "stock": 6,
+        "isActive": true
+      },
+      {
+        "id": "2-2",
+        "name": "White Case",
+        "price": 4500000,
+        "stock": 6,
+        "isActive": true
+      }
+    ],
+    "specifications": {
+      "layout": "75% (84 keys)",
+      "case": "Aluminum CNC",
+      "pcb": "Hotswap",
+      "plate": "Brass",
+      "connection": "USB-C",
+      "weight": "1.2kg"
+    },
+    "tags": ["kit", "75%", "aluminum", "hotswap"],
+    "createdAt": "2024-01-10T00:00:00Z",
+    "updatedAt": "2024-01-10T00:00:00Z"
+  },
+  {
+    "id": "3",
+    "name": "Cherry MX Red Switch",
+    "slug": "cherry-mx-red-switch",
+    "categoryId": "3",
+    "categoryName": "Switches",
+    "description": "Switch cơ học Cherry MX Red với lực nhấn 45g, phù hợp cho gaming",
+    "shortDescription": "Switch Cherry MX Red gaming",
+    "price": 15000,
+    "originalPrice": 18000,
+    "discountPercentage": 17,
+    "rating": 4.7,
+    "reviewCount": 234,
+    "stock": 500,
+    "isActive": true,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&h=400&fit=crop"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=300&h=200&fit=crop",
+    "variants": [
+      {
+        "id": "3-1",
+        "name": "10 switches",
+        "price": 15000,
+        "stock": 200,
+        "isActive": true
+      },
+      {
+        "id": "3-2",
+        "name": "50 switches",
+        "price": 70000,
+        "stock": 150,
+        "isActive": true
+      },
+      {
+        "id": "3-3",
+        "name": "100 switches",
+        "price": 130000,
+        "stock": 100,
+        "isActive": true
+      }
+    ],
+    "specifications": {
+      "type": "Linear",
+      "actuation": "45g",
+      "travel": "4mm",
+      "lifespan": "50M keystrokes",
+      "mount": "PCB mount"
+    },
+    "tags": ["cherry-mx", "red", "linear", "gaming"],
+    "createdAt": "2024-01-05T00:00:00Z",
+    "updatedAt": "2024-01-05T00:00:00Z"
+  },
+  {
+    "id": "4",
+    "name": "GMK Red Samurai Keycaps",
+    "slug": "gmk-red-samurai-keycaps",
+    "categoryId": "4",
+    "categoryName": "Keycaps",
+    "description": "Bộ keycap GMK Red Samurai với thiết kế Nhật Bản độc đáo, chất liệu PBT cao cấp",
+    "shortDescription": "Keycap GMK Red Samurai PBT",
+    "price": 2800000,
+    "originalPrice": 3200000,
+    "discountPercentage": 13,
+    "rating": 4.9,
+    "reviewCount": 67,
+    "stock": 15,
+    "isActive": true,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&h=400&fit=crop"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=300&h=200&fit=crop",
+    "variants": [
+      {
+        "id": "4-1",
+        "name": "TKL Kit",
+        "price": 2800000,
+        "stock": 8,
+        "isActive": true
+      },
+      {
+        "id": "4-2",
+        "name": "Full Size Kit",
+        "price": 3200000,
+        "stock": 7,
+        "isActive": true
+      }
+    ],
+    "specifications": {
+      "material": "PBT",
+      "profile": "Cherry",
+      "thickness": "1.5mm",
+      "printing": "Dye-sublimation",
+      "compatibility": "Cherry MX"
+    },
+    "tags": ["gmk", "red-samurai", "pbt", "japanese"],
+    "createdAt": "2024-01-12T00:00:00Z",
+    "updatedAt": "2024-01-12T00:00:00Z"
+  },
+  {
+    "id": "5",
+    "name": "Keyboard Wrist Rest",
+    "slug": "keyboard-wrist-rest",
+    "categoryId": "5",
+    "categoryName": "Accessories",
+    "description": "Tay đỡ cổ tay cao cấp làm từ gỗ tự nhiên, giảm mỏi tay khi sử dụng",
+    "shortDescription": "Tay đỡ cổ tay gỗ tự nhiên",
+    "price": 450000,
+    "originalPrice": 550000,
+    "discountPercentage": 18,
+    "rating": 4.6,
+    "reviewCount": 123,
+    "stock": 45,
+    "isActive": true,
+    "isFeatured": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&h=400&fit=crop"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300&h=200&fit=crop",
+    "variants": [
+      {
+        "id": "5-1",
+        "name": "TKL Size",
+        "price": 450000,
+        "stock": 25,
+        "isActive": true
+      },
+      {
+        "id": "5-2",
+        "name": "Full Size",
+        "price": 550000,
+        "stock": 20,
+        "isActive": true
+      }
+    ],
+    "specifications": {
+      "material": "Natural Wood",
+      "finish": "Varnished",
+      "height": "20mm",
+      "weight": "300g"
+    },
+    "tags": ["wrist-rest", "wood", "ergonomic"],
+    "createdAt": "2024-01-08T00:00:00Z",
+    "updatedAt": "2024-01-08T00:00:00Z"
+  },
+  {
+    "id": "6",
+    "name": "Razer BlackWidow V3 Pro",
+    "slug": "razer-blackwidow-v3-pro",
+    "categoryId": "6",
+    "categoryName": "Gaming Keyboards",
+    "description": "Bàn phím gaming wireless cao cấp với switch Razer Green, RGB Chroma",
+    "shortDescription": "Bàn phím gaming wireless RGB",
+    "price": 3800000,
+    "originalPrice": 4200000,
+    "discountPercentage": 10,
+    "rating": 4.8,
+    "reviewCount": 189,
+    "stock": 18,
+    "isActive": true,
+    "isFeatured": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=400&fit=crop"
+    ],
+    "thumbnail": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=300&h=200&fit=crop",
+    "variants": [
+      {
+        "id": "6-1",
+        "name": "Razer Green Switch",
+        "price": 3800000,
+        "stock": 10,
+        "isActive": true
+      },
+      {
+        "id": "6-2",
+        "name": "Razer Yellow Switch",
+        "price": 3800000,
+        "stock": 8,
+        "isActive": true
+      }
+    ],
+    "specifications": {
+      "layout": "Full Size (104 keys)",
+      "switch": "Razer Mechanical",
+      "connection": "Wireless + USB-C",
+      "backlight": "RGB Chroma",
+      "battery": "Up to 200 hours",
+      "weight": "1.1kg"
+    },
+    "tags": ["gaming", "wireless", "rgb", "razer"],
+    "createdAt": "2024-01-20T00:00:00Z",
+    "updatedAt": "2024-01-20T00:00:00Z"
+  }
+]

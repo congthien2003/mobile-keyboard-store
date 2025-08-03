@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Bàn phím cơ mới nhất 2024",
+    "subtitle": "Khám phá bộ sưu tập bàn phím cơ chất lượng cao",
+    "description": "Giảm giá lên đến 30% cho tất cả bàn phím cơ học",
+    "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=800&h=400&fit=crop",
+    "backgroundColor": "#0ea5e9",
+    "textColor": "#ffffff",
+    "buttonText": "Mua ngay",
+    "buttonColor": "#ffffff",
+    "buttonTextColor": "#0ea5e9",
+    "link": "/products?category=mechanical-keyboards",
+    "isActive": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "2",
+    "title": "Switch cơ học cao cấp",
+    "subtitle": "Trải nghiệm cảm giác gõ tuyệt vời",
+    "description": "Bộ sưu tập switch Cherry MX, Gateron, Kailh",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800&h=400&fit=crop",
+    "backgroundColor": "#d946ef",
+    "textColor": "#ffffff",
+    "buttonText": "Khám phá",
+    "buttonColor": "#ffffff",
+    "buttonTextColor": "#d946ef",
+    "link": "/products?category=switches",
+    "isActive": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "3",
+    "title": "Keycap custom độc đáo",
+    "subtitle": "Tùy chỉnh bàn phím của bạn",
+    "description": "Hơn 100+ bộ keycap đẹp và chất lượng",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&h=400&fit=crop",
+    "backgroundColor": "#10b981",
+    "textColor": "#ffffff",
+    "buttonText": "Xem thêm",
+    "buttonColor": "#ffffff",
+    "buttonTextColor": "#10b981",
+    "link": "/products?category=keycaps",
+    "isActive": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "4",
+    "title": "Kit tự lắp ráp",
+    "subtitle": "Tự tay tạo bàn phím mơ ước",
+    "description": "Bộ kit hoàn chỉnh cho người mới bắt đầu",
+    "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=800&h=400&fit=crop",
+    "backgroundColor": "#f59e0b",
+    "textColor": "#ffffff",
+    "buttonText": "Tìm hiểu",
+    "buttonColor": "#ffffff",
+    "buttonTextColor": "#f59e0b",
+    "link": "/products?category=keyboard-kits",
+    "isActive": true,
+    "sortOrder": 4
+  }
+]

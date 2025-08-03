@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "Mechanical Keyboards",
+    "slug": "mechanical-keyboards",
+    "description": "Bàn phím cơ học chất lượng cao với nhiều loại switch",
+    "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop",
+    "icon": "keyboard",
+    "productCount": 45,
+    "isActive": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "2",
+    "name": "Keyboard Kits",
+    "slug": "keyboard-kits",
+    "description": "Bộ kit tự lắp ráp bàn phím cơ",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=300&fit=crop",
+    "icon": "puzzle-piece",
+    "productCount": 28,
+    "isActive": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "3",
+    "name": "Switches",
+    "slug": "switches",
+    "description": "Các loại switch cơ học đa dạng",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400&h=300&fit=crop",
+    "icon": "circle",
+    "productCount": 67,
+    "isActive": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "4",
+    "name": "Keycaps",
+    "slug": "keycaps",
+    "description": "Bộ keycap đẹp và chất lượng cao",
+    "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop",
+    "icon": "square",
+    "productCount": 89,
+    "isActive": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "5",
+    "name": "Accessories",
+    "slug": "accessories",
+    "description": "Phụ kiện bàn phím cơ",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=300&fit=crop",
+    "icon": "tools",
+    "productCount": 34,
+    "isActive": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "6",
+    "name": "Gaming Keyboards",
+    "slug": "gaming-keyboards",
+    "description": "Bàn phím gaming chuyên nghiệp",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400&h=300&fit=crop",
+    "icon": "gamepad",
+    "productCount": 23,
+    "isActive": true,
+    "sortOrder": 6
+  }
+]
